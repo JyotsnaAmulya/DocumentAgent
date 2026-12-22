@@ -1,0 +1,42 @@
+{
+  "request_id": "543451fcdf",
+  "document_type": "Strategic Improvement Proposal",
+  "title": "Customer Experience Enhancement Plan – High‑Impact, Low‑Cost Roadmap",
+  "assumptions": [
+    "The budget is limited to a modest amount (e.g., < $20k) but the organization expects a comprehensive set of improvements",
+    "The request refers to all customer‑facing processes, touchpoints, and support functions",
+    "A short timeline (e.g., 6‑8 weeks) is required for delivery",
+    "Internal staff can allocate part‑time effort to execute the plan",
+    "Stakeholders will prioritize initiatives based on ROI and feasibility"
+  ],
+  "plan": [
+    {
+      "id": 1,
+      "task": "Current State Assessment",
+      "status": "done"
+    },
+    {
+      "id": 2,
+      "task": "Prioritized Improvement Initiatives",
+      "status": "done"
+    },
+    {
+      "id": 3,
+      "task": "Resource Allocation & Budget Optimization",
+      "status": "done"
+    },
+    {
+      "id": 4,
+      "task": "Implementation Timeline",
+      "status": "done"
+    },
+    {
+      "id": 5,
+      "task": "Risk Management & Success Metrics",
+      "status": "done"
+    }
+  ],
+  "summary": "This proposal delivers a focused, cost‑effective roadmap to elevate the customer experience within a tight budget and short timeline. By prioritizing high‑ROI actions, optimizing existing resources, and defining clear metrics, the plan ensures measurable improvements without overextending the organization.",
+  "document_path": "outputs/543451fcdf.docx",
+  "warnings": []
+}
